@@ -11,7 +11,7 @@ Hi, I'm Suchit.
 
 I am currently pursuing my Master of Science in Microelectronics Engineering at Technische Universität Braunschweig, Germany. I completed my Bachelor of Technology in Electronics Engineering from Dwarkadas J. Sanghvi College of Engineering, Mumbai, in 2024.
 
-My academic interests lie in semiconductor physics, computational nanoelectronics, and emerging electronic devices. I am particularly interested in understanding the physical mechanisms governing nanoscale electronic systems and using computational methods to investigate the properties of electronic materials and devices.
+My academic interests lie in computational condensed matter physics, semiconductor physics, and quantum materials. I am particularly interested in understanding the physical mechanisms governing electronic materials and nanoscale systems, and using computational methods to investigate their properties and behaviour. 
 
 Previously, I have worked on FPGA-based digital systems, RTL design, and hardware implementation of neural networks. I also founded **[RTLCopilot](https://www.rtlcopilot.com/)**, an open-source AI-assisted RTL-to-GDSII design automation platform. Building on this background, I aim to explore fundamental questions in semiconductor and quantum device technology through computational modelling and research, with the long-term goal of contributing to advances in next-generation electronic materials and devices.
 
@@ -21,7 +21,7 @@ Previously, I have worked on FPGA-based digital systems, RTL design, and hardwar
 - Computational Nanoelectronics
 - Computational Materials Modelling and First-Principles Methods (DFT)
 - Quantum Devices and Silicon Spin Qubits
-- Two-Dimensional Materials and Beyond-CMOS Technologies
+- Statistical Mechanics and Quantum Many-Body Physics
 
 ## Timeline / News
 
